@@ -1,0 +1,2 @@
+- [Vercel deployment patterns](vercel-deploy.md) — ZIP deploy uses walkDir+vUploadFile then vDeployFiles; GitHub deploy needs repo already linked to Vercel project
+- [Bot handler guard pattern](bot-guards.md) — all handlers guarded by ADMIN_CHAT_ID string comparison; multiple bot.on("callback_query") and bot.on("message") blocks are fine, each has its own guard
